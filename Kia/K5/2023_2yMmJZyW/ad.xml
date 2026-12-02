@@ -18,9 +18,10 @@
     <Accident>Не битый</Accident>
     <RegInRussia>Не на учете в РФ</RegInRussia>
     <OnOrder>Да</OnOrder>
+    <OnlyOnAvito>Нет</OnlyOnAvito>
     <Color>Чёрный</Color>
     <WheelType>Левый</WheelType>
-    <Price>1620000</Price>
+    <Price>1877000</Price>
     <ManagerName>Никита Сергеевич</ManagerName>
     <ContactPhone>+7 958 579-28-36</ContactPhone>
     <Address>Владивосток, ул. Стрельникова, 5</Address>
@@ -132,5 +133,6 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_2yMmJZyW/photos/37.jpg"/>
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_2yMmJZyW/photos/38.jpg"/>
     </Images>
+    <VideoFileURL><![CDATA[https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_2yMmJZyW/video.mp4]]></VideoFileURL>
   </Ad>
 </Ads>
