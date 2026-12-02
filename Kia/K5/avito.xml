@@ -18,6 +18,7 @@
     <Accident>Не битый</Accident>
     <RegInRussia>Не на учете в РФ</RegInRussia>
     <OnOrder>Да</OnOrder>
+    <OnlyOnAvito>Нет</OnlyOnAvito>
     <Color>Чёрный</Color>
     <WheelType>Левый</WheelType>
     <Price>1877000</Price>
@@ -132,6 +133,7 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_2yMmJZyW/photos/37.jpg"/>
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_2yMmJZyW/photos/38.jpg"/>
     </Images>
+    <VideoFileURL><![CDATA[https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_2yMmJZyW/video.mp4]]></VideoFileURL>
   </Ad>
   <Ad>
     <Id>heydealer-VljPk1nG</Id>
@@ -151,6 +153,7 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
     <Accident>Не битый</Accident>
     <RegInRussia>Не на учете в РФ</RegInRussia>
     <OnOrder>Да</OnOrder>
+    <OnlyOnAvito>Нет</OnlyOnAvito>
     <Color>Чёрный</Color>
     <WheelType>Левый</WheelType>
     <Price>1762000</Price>
@@ -266,6 +269,7 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2022_VljPk1nG/photos/38.jpg"/>
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2022_VljPk1nG/photos/39.jpg"/>
     </Images>
+    <VideoFileURL><![CDATA[https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2022_VljPk1nG/video.mp4]]></VideoFileURL>
   </Ad>
   <Ad>
     <Id>heydealer-9nNAgJyD</Id>
@@ -285,6 +289,7 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
     <Accident>Не битый</Accident>
     <RegInRussia>Не на учете в РФ</RegInRussia>
     <OnOrder>Да</OnOrder>
+    <OnlyOnAvito>Нет</OnlyOnAvito>
     <Color>Серый</Color>
     <WheelType>Левый</WheelType>
     <Price>1804000</Price>
@@ -399,6 +404,7 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_9nNAgJyD/photos/37.jpg"/>
       <Image url="https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_9nNAgJyD/photos/38.jpg"/>
     </Images>
+    <VideoFileURL><![CDATA[https://raw.githubusercontent.com/avito-stroyplus/avito-catalog/main/Kia/K5/2023_9nNAgJyD/video.mp4]]></VideoFileURL>
   </Ad>
   <Ad>
     <Id>heydealer-XlXJ3anY</Id>
