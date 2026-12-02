@@ -17,7 +17,8 @@
     <Transmission>Автомат</Transmission>
     <DriveType>Передний</DriveType>
     <Accident>Не битый</Accident>
-    <Owners>1</Owners>
+    <RegInRussia>Не на учете в РФ</RegInRussia>
+    <OnOrder>Да</OnOrder>
     <Color>Чёрный</Color>
     <WheelType>Левый</WheelType>
     <Price>1620000</Price>
@@ -147,7 +148,8 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
     <Transmission>Автомат</Transmission>
     <DriveType>Передний</DriveType>
     <Accident>Не битый</Accident>
-    <Owners>1</Owners>
+    <RegInRussia>Не на учете в РФ</RegInRussia>
+    <OnOrder>Да</OnOrder>
     <Color>Чёрный</Color>
     <WheelType>Левый</WheelType>
     <Price>1600000</Price>
@@ -278,7 +280,8 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
     <Transmission>Автомат</Transmission>
     <DriveType>Передний</DriveType>
     <Accident>Не битый</Accident>
-    <Owners>1</Owners>
+    <RegInRussia>Не на учете в РФ</RegInRussia>
+    <OnOrder>Да</OnOrder>
     <Color>Серый</Color>
     <WheelType>Левый</WheelType>
     <Price>1620000</Price>
