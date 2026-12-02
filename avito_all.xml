@@ -409,6 +409,8 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
     <Year>2022</Year>
     <GenerationId>18376883</GenerationId>
     <ModificationId>18412750</ModificationId>
+    <BodyType>Седан</BodyType>
+    <Doors>4</Doors>
     <Kilometrage>39468</Kilometrage>
     <Power>123</Power>
     <EngineSize>1.6</EngineSize>
@@ -715,7 +717,7 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
     <GenerationId>18183395</GenerationId>
     <ModificationId>18183396</ModificationId>
     <Kilometrage>61386</Kilometrage>
-    <Power>141</Power>
+    <Power>119</Power>
     <EngineSize>1.6</EngineSize>
     <FuelType>Гибрид</FuelType>
     <Transmission>Робот</Transmission>
@@ -1328,7 +1330,7 @@ KОНЕЧНАЯ СTOИМOСTЬ ПОД KЛЮЧ ВО BЛАДИВОСТОКЕ!
     <GenerationId>1205474</GenerationId>
     <ModificationId>22633208</ModificationId>
     <Kilometrage>20229</Kilometrage>
-    <Power>156</Power>
+    <Power>157</Power>
     <EngineSize>1.3</EngineSize>
     <FuelType>Бензин</FuelType>
     <Transmission>Вариатор</Transmission>
