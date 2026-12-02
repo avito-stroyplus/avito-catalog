@@ -15,6 +15,9 @@
     <FuelType>Бензин</FuelType>
     <Transmission>Автомат</Transmission>
     <DriveType>Передний</DriveType>
+    <Accident>Не битый</Accident>
+    <Owners>1</Owners>
+    <Color>Серый</Color>
     <WheelType>Левый</WheelType>
     <Price>1620000</Price>
     <Address>Владивосток, ул. Стрельникова, 5</Address>
